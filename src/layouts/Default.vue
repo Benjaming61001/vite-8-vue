@@ -1,6 +1,6 @@
 <template>
   <div id="default-layout">
-    <slot />
+    <router-view />
   </div>
 </template>
 

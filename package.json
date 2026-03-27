@@ -7,6 +7,7 @@
     "dev": "vp dev",
     "build": "run-p type-check \"build-only {@}\" --",
     "preview": "vp preview",
+    "test": "run-s test:*",
     "test:unit": "vp test",
     "test:e2e": "playwright test",
     "build-only": "vp build",

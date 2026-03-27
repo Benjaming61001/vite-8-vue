@@ -1,5 +1,6 @@
 <template>
   <main class="container">
+    <h1>You did it!</h1>
     <Default>
       <router-view />
     </Default>

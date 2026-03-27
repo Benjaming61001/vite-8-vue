@@ -19,6 +19,7 @@ describe('App', () => {
         plugins: [router],
       },
     })
-    expect(wrapper.text()).toContain('Component')
+    const component = wrapper.getComponent('#default-layout')
+    expect(component.isVisible()).toBeTruthy()
   })
 })

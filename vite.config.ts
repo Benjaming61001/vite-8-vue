@@ -81,7 +81,6 @@ export default defineConfig({
       'no-bitwise': 'error',
       'no-case-declarations': 'error',
       'no-console': 'warn',
-      'no-duplicate-imports': 'error',
       'no-else-return': [
         'error',
         {

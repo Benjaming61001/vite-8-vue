@@ -26,7 +26,7 @@ export default defineConfig({
     },
   },
   lint: {
-    plugins: ['eslint', 'typescript', 'unicorn', 'oxc', 'vue', 'vitest'],
+    plugins: ['eslint', 'import', 'typescript', 'unicorn', 'oxc', 'vue', 'vitest'],
     env: {
       browser: true,
     },
@@ -40,7 +40,7 @@ export default defineConfig({
       typeCheck: true,
     },
     rules: {
-      // eslint
+      // #region eslint
       'arrow-body-style': [
         'error',
         'as-needed',
@@ -130,14 +130,24 @@ export default defineConfig({
           onlyEquality: false,
         },
       ],
-      // oxc
+      // #endregion
+      // #region import
+      'import/exports-last': 'error',
+      'import/first': 'error',
+      'import/no-absolute-path': 'error',
+      'import/no-cycle': 'error',
+      'import/no-duplicates': 'error',
+      'import/no-self-import': 'error',
+      // #endregion
+      // #region oxc
       'oxc/approx-constant': 'error',
       'oxc/bad-bitwise-operator': 'error',
       'oxc/branches-sharing-code': 'error',
       'oxc/misrefactored-assign-op': 'error',
       'oxc/no-barrel-file': 'error',
       'oxc/no-const-enum': 'error',
-      // typescript
+      // #endregion
+      // #region typescript
       'typescript/array-type': 'error',
       'typescript/dot-notation': 'error',
       'typescript/no-empty-interface': 'warn',
@@ -153,7 +163,8 @@ export default defineConfig({
       'typescript/no-invalid-void-type': 'error',
       'typescript/require-await': 'error',
       'typescript/strict-void-return': 'error',
-      // vue
+      // #endregion
+      // #region vue
       'vue/define-emits-declaration': ['error', 'type-based'],
       'vue/define-props-declaration': ['error', 'type-based'],
       'vue/no-import-compiler-macros': 'error',
@@ -164,6 +175,7 @@ export default defineConfig({
       'vue/require-typed-ref': 'error',
       'vue/valid-define-emits': 'error',
       'vue/valid-define-props': 'error',
+      // #endregion
     },
   },
   plugins: [vue(), vueJsx(), vueDevTools(), tailwindcss()],

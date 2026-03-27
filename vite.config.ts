@@ -132,6 +132,7 @@ export default defineConfig({
       ],
       // #endregion
       // #region import
+      'import/consistent-type-specifier-style': ['error', 'prefer-top-level'],
       'import/exports-last': 'error',
       'import/first': 'error',
       'import/no-absolute-path': 'error',

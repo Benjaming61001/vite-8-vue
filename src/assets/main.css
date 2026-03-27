@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@utility container {
+  margin-inline: auto;
+}
+
+@theme {
+  --color-primary: rgb(22, 23, 28);
+  --color-nickel: #3b3440;
+  --color-background: rgb(22, 23, 28);
+}
+
+:root {
+  interpolate-size: allow-keywords;
+}
+
+#app {
+  min-height: 100dvh;
+  background-color: var(--color-background);
+}
+
+main {
+  min-height: 100dvh;
+}

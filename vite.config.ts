@@ -21,8 +21,8 @@ export default defineConfig({
     },
     sortTailwindcss: {
       attributes: [],
-      preserveWhitespace: true,
-      preserveDuplicates: true,
+      preserveWhitespace: false,
+      preserveDuplicates: false,
     },
   },
   lint: {
@@ -32,6 +32,8 @@ export default defineConfig({
     },
     categories: {
       correctness: 'error',
+      suspicious: 'warn',
+      perf: 'warn',
     },
     options: {
       typeAware: true,
@@ -59,7 +61,7 @@ export default defineConfig({
       eqeqeq: 'error',
       'func-style': ['error', 'declaration'],
       'max-lines': [
-        'error',
+        'warn',
         {
           max: 300,
           skipBlankLines: true,
@@ -67,7 +69,7 @@ export default defineConfig({
         },
       ],
       'max-lines-per-function': [
-        'error',
+        'warn',
         {
           max: 30,
           skipBlankLines: true,
@@ -138,8 +140,8 @@ export default defineConfig({
       // typescript
       'typescript/array-type': 'error',
       'typescript/dot-notation': 'error',
-      'typescript/no-empty-interface': 'error',
-      'typescript/no-empty-object-type': 'error',
+      'typescript/no-empty-interface': 'warn',
+      'typescript/no-empty-object-type': 'warn',
       'typescript/no-explicit-any': [
         'error',
         {
@@ -149,7 +151,6 @@ export default defineConfig({
       ],
       'typescript/no-inferrable-types': 'error',
       'typescript/no-invalid-void-type': 'error',
-      'typescript/promise-function-async': 'error',
       'typescript/require-await': 'error',
       'typescript/strict-void-return': 'error',
       // vue

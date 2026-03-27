@@ -138,6 +138,7 @@ export default defineConfig({
       'import/no-cycle': 'error',
       'import/no-duplicates': 'error',
       'import/no-self-import': 'error',
+      'import/no-unassigned-import': 'off',
       // #endregion
       // #region oxc
       'oxc/approx-constant': 'error',
